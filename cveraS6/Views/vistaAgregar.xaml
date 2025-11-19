@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="cveraS6.Views.vistaAgregar"
+             Title="vistaAgregar">
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="20">
+
+        <Label 
+            Text="Agregar Estudiante"
+            FontSize="18"
+            FontAttributes="Bold"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Entry
+            x:Name="txtNombre"
+            Placeholder="Ingrese el Nombre" />
+        <Entry
+            x:Name="txtApellido"
+            Placeholder="Ingrese el Apellido" />
+        <Entry
+            x:Name="txtEdad"
+            Placeholder="Ingrese la Edad" />
+
+        <Button 
+            x:Name="btnGuardar"
+            Text="Agregar"
+            Clicked="btnGuardar_Clicked" />
+
+    </VerticalStackLayout>
+</ContentPage>
